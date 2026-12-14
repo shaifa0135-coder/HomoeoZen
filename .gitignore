@@ -1,0 +1,21 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime logs and generated files
+storage/logs/*.log
+*.log
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Dependencies / caches
+vendor/
+node_modules/
+__pycache__/
+*.py[cod]
